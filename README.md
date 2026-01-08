@@ -1,11 +1,5 @@
 ### Hey there, I’m Anas! 👋
 
-I enjoy coding in **Python**, **JavaScript** & **C**, and I’m diving into **Web Development** while dreaming about **AI/ML adventures** in the future. 🚀  
-I’m passionate about **building apps that solve real problems and make a meaningful impact**.  
-
-Outside the screen, I’m into **chess, billiards, calisthenics, and swimming**.  
-Basically, I like keeping both my **mind and body active**. 🧠💪  
-
 ---
 
 ### :hammer_and_wrench: Languages and Tools :
