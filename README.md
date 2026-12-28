@@ -1,28 +1,15 @@
-### Hey there, I’m Anas! 👋
+# Hi, I'm Anas El Kassimi
 
----
+I'm a software developer based in Morocco. I studied programming at 1337 (42 Network) and have worked in QA automation and freelance development.
 
-<!-- ### :hammer_and_wrench: Languages and Tools : -->
+I'm building a small HTTP server in Java to understand what happens between a client sending a request and the server sending a response. One question I've been working through is how to handle a request that arrives across several reads from a TCP socket.
 
-<!-- <div style="display:flex;justify-content:space-around;align-items: flex-end;">
-<img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" width="50xp" />
-<img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png" width="50px"/>
-<img src="https://cdn-icons-png.flaticon.com/512/5968/5968267.png" width="50px"/>
-<img src="https://cdn-icons-png.flaticon.com/512/5968/5968242.png" width="50px"/>
-<img src="https://th.bing.com/th/id/Rb3e6202f5356edebd8c8205623eef0f1?rik=2tDqbcLpDFguLg&riu=http%3A%2F%2Fwww.shadowandy.net%2Fwp%2Fwp-content%2Fuploads%2Fdocker.png&ehk=d2o4OLvE5SZOjrajjCgOCdzXQ9xmehUy6vTEhPPFi3c%3D&risl=&pid=ImgRaw" width="50px" />
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/1200px-C_Programming_Language.svg.png" width="50px" />
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1200px-ISO_C%2B%2B_Logo.svg.png" width="50px" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="50px"/>
- <img src="https://cdn-icons-png.flaticon.com/512/919/919837.png" width="50px"/> -->
+## Projects
 
----
+- **[Inception](https://github.com/elkassimianas/Inception)** — I used Docker Compose to run Nginx, WordPress and MariaDB in separate containers. This project taught me how the web server, application and database work together.
+- **[Blog automation](https://github.com/elkassimianas/n8n-ai-blog-automation)** — I built an n8n workflow that reads keywords from Google Sheets, uses OpenRouter to generate content and saves the result as a WordPress draft.
+- **[Browser testing](https://github.com/elkassimianas/RobotFramework-test)** — I used Robot Framework and SeleniumLibrary to check that a user reaches the dashboard after signing in and configured GitHub Actions to collect test reports.
 
-### 📬 Let’s Connect
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/elkassimianas)  
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anas-el-kassimi/)  
+I'm interested in backend development, developer tools and automated testing. I'm open to internships and junior software engineering roles.
 
----
-
-✨ *“Code. Solve. Create. Repeat.”*  
-
-</div>
+[Connect with me on LinkedIn](https://www.linkedin.com/in/anas-el-kassimi/)
